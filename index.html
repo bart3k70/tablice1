@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body onload="pokazTablice()">
+
+    <div id="pole"></div>
+
+    <script>
+        function pokazTablice() {
+            let kolory = ["Czerwony", "Zielony", "Niebieski","Czarny"];        
+            document.getElementById("pole").innerHTML = kolory;
+
+            function pokazTablice(){
+                for (i=0; i<kolory.length; i++){
+                    container.innerHTML += `<p>${kolory[i]}</p>`;
+                };
+
+            };
+            
+            
+        }
+    </script>
+
+</body>
+</html>
